@@ -1,18 +1,19 @@
-# React + Vite
+## 🧠 React Quiz App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React Quiz App is an interactive quiz application built with React, designed to test users’ knowledge through timed questions, score tracking, and instant feedback.
 
-Currently, two official plugins are available:
+This project focuses on state management, component-driven architecture, and handling real-world user interactions in a React application.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+❓ Multiple-choice quiz questions
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+⏱️ Timer-based quiz flow
 
-Note: This will impact Vite dev & build performances.
+📊 Real-time score tracking
 
-## Expanding the ESLint configuration
+✅ Instant answer feedback
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🔁 Restart quiz functionality
+
+📱 Responsive and clean UI
